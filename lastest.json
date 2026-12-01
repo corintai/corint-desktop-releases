@@ -4,25 +4,33 @@
   "platforms": {
     "darwin-aarch64": {
       "version": "0.1.0",
-      "build_id": "202612011954",
-      "pub_date": "2026-12-01T11:54:00.000Z",
-      "app_version": "0.1.0+202612011954",
-      "notes": "Development build",
-      "url": "https://github.com/corintai/corint-desktop-releases/releases/download/v0.1.0-202612011954/corint-desktop-0.1.0-202612011954-darwin-aarch64.dmg",
-      "sha256": "c020e4b523d507f3b94477346e70c6360dcbbda46920abee175537afa91705d5",
-      "size": 13713036,
-      "installers": []
+      "build_id": "202612012030",
+      "pub_date": "2026-12-01T12:30:00.000Z",
+      "app_version": "0.1.0+202612012030",
+      "notes": "Enable signed automatic updates on macOS and Windows. Embed the updater public key, verify version-bound signatures, and avoid duplicate update error messages.\n",
+      "url": "https://github.com/corintai/corint-desktop-releases/releases/download/v0.1.0-202612012030/corint-desktop-0.1.0-202612012030-darwin-aarch64.app.tar.gz",
+      "sha256": "a39dcb59f2191cebedf04c4d0475990c9aef217139860f9cefff84a2451e091c",
+      "size": 14006113,
+      "installers": [
+        {
+          "url": "https://github.com/corintai/corint-desktop-releases/releases/download/v0.1.0-202612012030/corint-desktop-0.1.0-202612012030-darwin-aarch64-installer.dmg",
+          "sha256": "d665a1a38642606e9f324758e6842deb4aa70fbcf22b074d2ad6f8dc9e332950",
+          "size": 13712155
+        }
+      ],
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTkUwYVdrek5BWXhQaXN6OHRXNUpEaTBQTTArS1FmakU5TSttK1NqNTZQdC9QNE5WOHhHcTdjRmdLSkJaSERBN3M3WVlacWFRZUwvNmpybEp4cUpXaENwcnc1UXJLMHc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTI4MzEwCWZpbGU6Q29yaW50IERlc2t0b3AuYXBwLnRhci5negl2ZXJzaW9uOjAuMS4wKzIwMjYxMjAxMjAzMApsUUFVM0VaYmtOalZNN1dTeEIzM0hYc1VlMUV2ZzMzZjRFc1NYaHlFZDN2anQxWjZXMWdUaUdzYW1UbjNqMnUyaytHejR5YnhaYTlqdHNCK29aMFBCZz09Cg=="
     },
     "windows-x86_64": {
       "version": "0.1.0",
-      "build_id": "202612011954",
-      "pub_date": "2026-12-01T11:54:00.000Z",
-      "app_version": "0.1.0+202612011954",
-      "notes": "Development build",
-      "url": "https://github.com/corintai/corint-desktop-releases/releases/download/v0.1.0-202612011954/corint-desktop-0.1.0-202612011954-windows-x86_64.exe",
-      "sha256": "7e71c8cf70ebee91f158dcb05b90efaffb24183f3e7c7b70611df76588716c3d",
-      "size": 5843488,
-      "installers": []
+      "build_id": "202612012030",
+      "pub_date": "2026-12-01T12:30:00.000Z",
+      "app_version": "0.1.0+202612012030",
+      "notes": "Enable signed automatic updates on macOS and Windows. Embed the updater public key, verify version-bound signatures, and avoid duplicate update error messages.\n",
+      "url": "https://github.com/corintai/corint-desktop-releases/releases/download/v0.1.0-202612012030/corint-desktop-0.1.0-202612012030-windows-x86_64.exe",
+      "sha256": "c9c15c809ea0ab2506dfca90a0ba0ed72dd9355e1269f02f02f1854674adf155",
+      "size": 5851613,
+      "installers": [],
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTkUwYVdrek5BWXc2WFlVa012czNIYjBxRmpLUTFkSWdBbHFHemljc3RtZG9td1Nqa2FYQ0FTeEZ3VHMwcERFczR3Zmk1MUloS2JGc0tYc251UWtOU2dyUmhic1RyeEFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTI4MzI4CWZpbGU6Q29yaW50IERlc2t0b3BfMC4xLjArMjAyNjEyMDEyMDMwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMCsyMDI2MTIwMTIwMzAKYU5CV1p4QktwZnF6OXJJNE91K0pmUU1oZGlDQUtWRjkwN0cySDRJR1h1L0F3YWlwQnVRMjY5NUxiVW81UEx4VHFWUUVjMDllUU9kcDhxSjJ1bElhQVE9PQo="
     }
   }
 }
