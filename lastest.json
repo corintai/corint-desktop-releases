@@ -3,34 +3,34 @@
   "download_base": "https://github.com/corintai/corint-desktop-releases/releases/download/",
   "platforms": {
     "darwin-aarch64": {
-      "version": "0.1.1",
-      "build_id": "202612012122",
-      "pub_date": "2026-12-01T13:22:00.000Z",
-      "app_version": "0.1.1+202612012122",
-      "notes": "install the updated version after user confirm\n",
-      "url": "https://github.com/corintai/corint-desktop-releases/releases/download/v0.1.1-202612012122/corint-desktop-0.1.1-202612012122-darwin-aarch64.app.tar.gz",
-      "sha256": "a9c5734445600840597fa59b02006ab018402efb052cc5593651a670690680d7",
-      "size": 14030479,
+      "version": "0.1.2",
+      "build_id": "202612012125",
+      "pub_date": "2026-12-01T13:25:00.000Z",
+      "app_version": "0.1.2+202612012125",
+      "notes": "first normal version\n",
+      "url": "https://github.com/corintai/corint-desktop-releases/releases/download/v0.1.2-202612012125/corint-desktop-0.1.2-202612012125-darwin-aarch64.app.tar.gz",
+      "sha256": "352097586bc9dd12654396adc529f623c2a1e8de88adddb8f3379227769205bc",
+      "size": 14030473,
       "installers": [
         {
-          "url": "https://github.com/corintai/corint-desktop-releases/releases/download/v0.1.1-202612012122/corint-desktop-0.1.1-202612012122-darwin-aarch64-installer.dmg",
-          "sha256": "72b39613fde57a6f68eebdfbeecb94e31f6763848590950b18b3b04998310971",
-          "size": 13735429
+          "url": "https://github.com/corintai/corint-desktop-releases/releases/download/v0.1.2-202612012125/corint-desktop-0.1.2-202612012125-darwin-aarch64-installer.dmg",
+          "sha256": "f82fb79796d0b01005921152099f2f69f0c474a9795c6422812f1fe24cfc29a5",
+          "size": 13735411
         }
       ],
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTkUwYVdrek5BWXg3QndEc3dwZ0tGWURPN1JXYkpteXRDdWQ2WVFnT0pnVFdTeExzRGMrdjJzamJKT1RjcXJTUm80RFNnMi83VGxTTFYrL3BHZFlRYmJwQWF3ZnVORGdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTMxNDEyCWZpbGU6Q29yaW50IERlc2t0b3AuYXBwLnRhci5negl2ZXJzaW9uOjAuMS4xKzIwMjYxMjAxMjEyMgpNMmZXWUQwQ3R5cEIvdk5pTDFCRVEzdVY1L1RqRksyU1E3OVhKK3RtNy9WMFdKSkJjRXZtWXRJaE8waVJKTm1zdk9MNk9mVUl2Q0ljeU9xRkxGVkVBUT09Cg=="
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTkUwYVdrek5BWTVNNitFSlh1czR4K3A3cEZ5ZEVZVnM5bDhQaThEYnBCWEFwMW44RjlkdVNlT0lRN0U2bzFxY2hiSnlWVzRUYTZka1JtUFpkZ25HKzlFYjR0ZFhZeHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTMxNjA4CWZpbGU6Q29yaW50IERlc2t0b3AuYXBwLnRhci5negl2ZXJzaW9uOjAuMS4yKzIwMjYxMjAxMjEyNQpoNFN1ZGRVZmNMTUZQM1R5UStFaG5hb0Q4anZuSHdtM1d1emhldkJxYVJkL0k1ZDBrekx6RnF6cVdFZ0JlMERIckc4U0Q3MjAvOTFDZm8vaHlzbWNDUT09Cg=="
     },
     "windows-x86_64": {
-      "version": "0.1.1",
-      "build_id": "202612012122",
-      "pub_date": "2026-12-01T13:22:00.000Z",
-      "app_version": "0.1.1+202612012122",
-      "notes": "install the updated version after user confirm\n",
-      "url": "https://github.com/corintai/corint-desktop-releases/releases/download/v0.1.1-202612012122/corint-desktop-0.1.1-202612012122-windows-x86_64.exe",
-      "sha256": "56a945e110510874979b39d3e4d464a3c927014fa497ca5e2a300b1c303d045d",
-      "size": 5858445,
+      "version": "0.1.2",
+      "build_id": "202612012125",
+      "pub_date": "2026-12-01T13:25:00.000Z",
+      "app_version": "0.1.2+202612012125",
+      "notes": "first normal version\n",
+      "url": "https://github.com/corintai/corint-desktop-releases/releases/download/v0.1.2-202612012125/corint-desktop-0.1.2-202612012125-windows-x86_64.exe",
+      "sha256": "6892bb3a224f6b50f1765bc69e619dfb2f362c34f345243a70926bf1769622e3",
+      "size": 5856123,
       "installers": [],
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTkUwYVdrek5BWTJoSndCVUN1L3hDbFJTMVNvdUErQ2wvNmhsT1U5WXA4eHlMNy9qR2szTFFzUE5jaWpqL1NnWk1McE5RUk5kZC93Ly9NOHRGanYvY0lYN2VZMU5pMVF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTMxNDI3CWZpbGU6Q29yaW50IERlc2t0b3BfMC4xLjErMjAyNjEyMDEyMTIyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMSsyMDI2MTIwMTIxMjIKdkxoZmFBRWExVFJsN3JiZndZT2trbTZEVXQ2SXltZEIxT29OdW5qOVl4ZU4zTHdIQk1ma2FOZklaY1NQT2VXYzU2eEswc2FLZU9Eb1BBWThBNXZmRGc9PQo="
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTkUwYVdrek5BWTVHcDVpQzIxd3hMM0hib1R6Y1h5KzZkRUN2UENCWlRnaU9wRlBhQ3RTbHJQaytQbnhiaDdNTFgwTUdLbnJCZzk2YlJId3BtRnU5OXdEK2RCa0FiVHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTMxNjIzCWZpbGU6Q29yaW50IERlc2t0b3BfMC4xLjIrMjAyNjEyMDEyMTI1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMisyMDI2MTIwMTIxMjUKV2hpYmowQUI0b1B3dW1FcGhaak9oaXpZbys5WWgyQnBwUVlib1ZyLzdpRnVNa3NQSVlkY1VVenZ4MTBOMEdtVmZDai9mb0VQQ0hwWFhsZTJYL3hFQUE9PQo="
     }
   }
 }
