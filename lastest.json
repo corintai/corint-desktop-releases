@@ -1,21 +1,27 @@
 {
   "schema_version": 1,
-  "version": "0.1.0",
-  "build_id": "202612011854",
-  "pub_date": "2026-12-01T10:54:00.000Z",
-  "app_version": "0.1.0+202612011854",
-  "notes": "Development build",
   "download_base": "https://github.com/corintai/corint-desktop-releases/releases/download/",
   "platforms": {
     "darwin-aarch64": {
       "version": "0.1.0",
-      "build_id": "202612011854",
-      "pub_date": "2026-12-01T10:54:00.000Z",
-      "app_version": "0.1.0+202612011854",
+      "build_id": "202612011954",
+      "pub_date": "2026-12-01T11:54:00.000Z",
+      "app_version": "0.1.0+202612011954",
       "notes": "Development build",
-      "url": "v0.1.0-202612011854/corint-desktop-0.1.0-202612011854-darwin-aarch64.dmg",
-      "sha256": "2f820afce238b7ff3e2b439ab1ae4bc307d29920fc8518b9150d7fc3ec9edb27",
-      "size": 13703715,
+      "url": "https://github.com/corintai/corint-desktop-releases/releases/download/v0.1.0-202612011954/corint-desktop-0.1.0-202612011954-darwin-aarch64.dmg",
+      "sha256": "c020e4b523d507f3b94477346e70c6360dcbbda46920abee175537afa91705d5",
+      "size": 13713036,
+      "installers": []
+    },
+    "windows-x86_64": {
+      "version": "0.1.0",
+      "build_id": "202612011954",
+      "pub_date": "2026-12-01T11:54:00.000Z",
+      "app_version": "0.1.0+202612011954",
+      "notes": "Development build",
+      "url": "https://github.com/corintai/corint-desktop-releases/releases/download/v0.1.0-202612011954/corint-desktop-0.1.0-202612011954-windows-x86_64.exe",
+      "sha256": "7e71c8cf70ebee91f158dcb05b90efaffb24183f3e7c7b70611df76588716c3d",
+      "size": 5843488,
       "installers": []
     }
   }
