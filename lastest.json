@@ -4,33 +4,33 @@
   "platforms": {
     "darwin-aarch64": {
       "version": "0.1.0",
-      "build_id": "202612012043",
-      "pub_date": "2026-12-01T12:43:00.000Z",
-      "app_version": "0.1.0+202612012043",
-      "notes": "Fix automatic updates on cold startup by initializing the TLS provider and configuring the native updater endpoint. Include signed macOS and Windows update packages with version-bound signature verification.\n",
-      "url": "https://github.com/corintai/corint-desktop-releases/releases/download/v0.1.0-202612012043/corint-desktop-0.1.0-202612012043-darwin-aarch64.app.tar.gz",
-      "sha256": "2c49fa277a04ebeadcfa7ac02cfc102fdf155ed1470bf6f4210c5e5156c733a6",
-      "size": 14005620,
+      "build_id": "202612012049",
+      "pub_date": "2026-12-01T12:49:00.000Z",
+      "app_version": "0.1.0+202612012049",
+      "notes": "Fix automatic updates on cold startup: initialize TLS, configure the native updater endpoint, and keep software updates available while macOS Keychain authorization is pending. Include signed macOS and Windows packages with version-bound signature verification.\n",
+      "url": "https://github.com/corintai/corint-desktop-releases/releases/download/v0.1.0-202612012049/corint-desktop-0.1.0-202612012049-darwin-aarch64.app.tar.gz",
+      "sha256": "8b3574ac72dfb69cd7b96d722bf08dbc13f59acedad21927625a6576cbfdfbe8",
+      "size": 14028142,
       "installers": [
         {
-          "url": "https://github.com/corintai/corint-desktop-releases/releases/download/v0.1.0-202612012043/corint-desktop-0.1.0-202612012043-darwin-aarch64-installer.dmg",
-          "sha256": "0fd4dadd41b14851446e59c499dd470f719bf074049256dd97d31b196710ae6d",
-          "size": 13711353
+          "url": "https://github.com/corintai/corint-desktop-releases/releases/download/v0.1.0-202612012049/corint-desktop-0.1.0-202612012049-darwin-aarch64-installer.dmg",
+          "sha256": "fff60ed6d056d515126a9f5dabf6c40d22743b07371fdbb291c03ee626a13df2",
+          "size": 13733489
         }
       ],
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTkUwYVdrek5BWS8rQms4UXJzaER3Rzh3TzZLekgzM043S09vaXoyY1g0ZFcyVmRhQ2lxZTY3cmZ3WmJZakVIWUpWRVBCRHJ1TFYvcmU5K1gxNUF0ZXNFaFVOZnQ3a1FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTI5MDcwCWZpbGU6Q29yaW50IERlc2t0b3AuYXBwLnRhci5negl2ZXJzaW9uOjAuMS4wKzIwMjYxMjAxMjA0MwpFQ2xqOERPMmFsRkIvaThuNm05bE9YWWZ0TTRMR1VUOGNOZmtMVkRBTFdZSWZKMUV6SHVjdllGWTVWeEpLTDdqRTJIUVFvUDQ1MUU5cTdWcWQrY3lCdz09Cg=="
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTkUwYVdrek5BWTF2aUhyZ3hzL0I4ZTdPeGNzemozMHRINktGbGtuU1VSMFBOVUE1UG1Ld1FHVi9NRGVxN2xpN2dGM3E0aUhiVkZCeE0vMTBXa2dSYzdOZHVNQUsvZWdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTI5MzgxCWZpbGU6Q29yaW50IERlc2t0b3AuYXBwLnRhci5negl2ZXJzaW9uOjAuMS4wKzIwMjYxMjAxMjA0OQptL2hSK21zRUFSRFVWSUlkUVROTmxyLytRZDViWEw5TnR2dmltK3RuZXRJK1o5TmgvanJEaGtZaDU2L3RBWEYxdGthRXRZM0NuMjBjVkpKcWpuTDNDQT09Cg=="
     },
     "windows-x86_64": {
       "version": "0.1.0",
-      "build_id": "202612012043",
-      "pub_date": "2026-12-01T12:43:00.000Z",
-      "app_version": "0.1.0+202612012043",
-      "notes": "Fix automatic updates on cold startup by initializing the TLS provider and configuring the native updater endpoint. Include signed macOS and Windows update packages with version-bound signature verification.\n",
-      "url": "https://github.com/corintai/corint-desktop-releases/releases/download/v0.1.0-202612012043/corint-desktop-0.1.0-202612012043-windows-x86_64.exe",
-      "sha256": "b2aeb56c4a668f8f8904915f93f45b58782d30247aa094224b390777205e6e5d",
-      "size": 5840393,
+      "build_id": "202612012049",
+      "pub_date": "2026-12-01T12:49:00.000Z",
+      "app_version": "0.1.0+202612012049",
+      "notes": "Fix automatic updates on cold startup: initialize TLS, configure the native updater endpoint, and keep software updates available while macOS Keychain authorization is pending. Include signed macOS and Windows packages with version-bound signature verification.\n",
+      "url": "https://github.com/corintai/corint-desktop-releases/releases/download/v0.1.0-202612012049/corint-desktop-0.1.0-202612012049-windows-x86_64.exe",
+      "sha256": "535f35e9c374afb5f9ec15f6743182958225ac375e16c1f1390e2abdd9b10190",
+      "size": 5852932,
       "installers": [],
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTkUwYVdrek5BWXc0UzRGSHhnQkYyUExaQTY2WUdROGRWTkg5SmpiVmxsOWhSMG5OTzhud3U0aUxEeGU2UjA2K3NFRTBRaFBhanFYYXh2b2h6WUkxblVVbzJCZHI4elFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTI5MDg2CWZpbGU6Q29yaW50IERlc2t0b3BfMC4xLjArMjAyNjEyMDEyMDQzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMCsyMDI2MTIwMTIwNDMKeGdkTlEyZzc3MWpFYlMySnR3YkRYSEJsdzFzUmlBMG5TM2hybEpHTjlRRGJLK1BoYmIyT3RSOVhhQ295RnVWdVlybFc5ejlzalNpNlZMU0o3Z3lKQ2c9PQo="
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTkUwYVdrek5BWXlaOXVEcFpsallpVm9zL1AvakEyc0UzS1Q1VTdqVzVpS2l3R3B2QnBZbE5kMWtSREFyOGVBaHNMK2NXL3h5UGcwSlF4THdmSzAxdG5OSU1lNzJqT1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTI5Mzk2CWZpbGU6Q29yaW50IERlc2t0b3BfMC4xLjArMjAyNjEyMDEyMDQ5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMCsyMDI2MTIwMTIwNDkKMm03c0JPMUs5TFlVNndiY2l2Y1BGMVV5WHA4Z2kza3hlVGJnSGlpWC9DQ2NiTmJuTERka2x1R284OVlhZ2ZYdUhiU00wWWZ6dkN1QTBVcFp6WitLQVE9PQo="
     }
   }
 }
