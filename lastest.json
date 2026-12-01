@@ -4,33 +4,33 @@
   "platforms": {
     "darwin-aarch64": {
       "version": "0.1.1",
-      "build_id": "202612012058",
-      "pub_date": "2026-12-01T12:58:00.000Z",
-      "app_version": "0.1.1+202612012058",
+      "build_id": "202612012111",
+      "pub_date": "2026-12-01T13:11:00.000Z",
+      "app_version": "0.1.1+202612012111",
       "notes": "Development build",
-      "url": "https://github.com/corintai/corint-desktop-releases/releases/download/v0.1.1-202612012058/corint-desktop-0.1.1-202612012058-darwin-aarch64.app.tar.gz",
-      "sha256": "d6738a1d02a19bd2022624d85ddcd856e0317324d3dc72e65f66ad6daa14b4c7",
-      "size": 14028139,
+      "url": "https://github.com/corintai/corint-desktop-releases/releases/download/v0.1.1-202612012111/corint-desktop-0.1.1-202612012111-darwin-aarch64.app.tar.gz",
+      "sha256": "78fdb6f6c9d5a2ee2758e2a4379b73e3d791d8944baae2942194f1172ac9c34f",
+      "size": 14027891,
       "installers": [
         {
-          "url": "https://github.com/corintai/corint-desktop-releases/releases/download/v0.1.1-202612012058/corint-desktop-0.1.1-202612012058-darwin-aarch64-installer.dmg",
-          "sha256": "4ff84d467a407696f63148741ca66bd7801bc2c4a21da5c98e5de5a84c4fc4a7",
-          "size": 13733485
+          "url": "https://github.com/corintai/corint-desktop-releases/releases/download/v0.1.1-202612012111/corint-desktop-0.1.1-202612012111-darwin-aarch64-installer.dmg",
+          "sha256": "316c3d953b2d59448fc8478b8b098f9d327feac5346056135cd50c611a706aa5",
+          "size": 13733347
         }
       ],
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTkUwYVdrek5BWTExK0JQS2drM2RMWW90TFUyNStKL1hTOXNTU0VqaTVZK2lRdnRUVktVT0hJdjRFd1UrN1ZJZ2ZSL0VLNUtZSlNaelJsQmlDcHNrdm5UK2Z1cE5iekEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTI5OTQwCWZpbGU6Q29yaW50IERlc2t0b3AuYXBwLnRhci5negl2ZXJzaW9uOjAuMS4xKzIwMjYxMjAxMjA1OApZajAydmg4Tm1JQ2ljSjJJMkU2ZmtUOVRTQVNiNmp3bzNtY21NTi9oOWdwejgwZUM0N0VHcm1zQ25nandCc1RHV0I4Mzg4WnF1ZGlYMTZYV2NiZExEdz09Cg=="
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTkUwYVdrek5BWTNreEJSZlRDVk9iM21ldnNDcElxMzlQeEhnTlI3MWk5Q0NteHExc3I3UjBIL29kQ2pWN3FDQThHQzlrdkdTb0FSSVdnTnoxNmNXMStYN0EyLzRJSXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTMwNzIwCWZpbGU6Q29yaW50IERlc2t0b3AuYXBwLnRhci5negl2ZXJzaW9uOjAuMS4xKzIwMjYxMjAxMjExMQpXWmpnYXNWbGVmelJONmdtaDhjTzRWMXo1Z08xYlN6cEdBTE1BYUk3VWNOaHNVcW82U2poajZrY1hydjc5akJYNGphRHJwNEQ3ZERrOWN6UEJ2QnlDZz09Cg=="
     },
     "windows-x86_64": {
       "version": "0.1.1",
-      "build_id": "202612012058",
-      "pub_date": "2026-12-01T12:58:00.000Z",
-      "app_version": "0.1.1+202612012058",
+      "build_id": "202612012111",
+      "pub_date": "2026-12-01T13:11:00.000Z",
+      "app_version": "0.1.1+202612012111",
       "notes": "Development build",
-      "url": "https://github.com/corintai/corint-desktop-releases/releases/download/v0.1.1-202612012058/corint-desktop-0.1.1-202612012058-windows-x86_64.exe",
-      "sha256": "13faadf6091b1547d03a2df2b033201bc5604d1c59436b9c1a488b48cb4bc95a",
-      "size": 5857374,
+      "url": "https://github.com/corintai/corint-desktop-releases/releases/download/v0.1.1-202612012111/corint-desktop-0.1.1-202612012111-windows-x86_64.exe",
+      "sha256": "cea82bdff14c6d3d3ab2db00afc296c93055471021f8fc39ded9fc5bb8ea5fde",
+      "size": 5852134,
       "installers": [],
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTkUwYVdrek5BWThqZkhza0tXd1JqMzY3WXlaQlRybGdyT3Q2SEozZmZPSXdvMTFKUjBFa1NVdDA5WWVaUW1DanJPOE5TS1FyZUhrRXhNL0tWYUczQVVtSXlCUW9GUXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTI5OTU1CWZpbGU6Q29yaW50IERlc2t0b3BfMC4xLjErMjAyNjEyMDEyMDU4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMSsyMDI2MTIwMTIwNTgKb3ovNEd0NW1oamFWVkxzZ2ZQb1J3UkJVRWNGSHFSTHRkaXh4YTAyd0Uzdmo2clBvMVkxUnVhQkdPdW1WUlBjbCtlNW1iajE4d3lOSEZoSHNHT1VqQ3c9PQo="
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTkUwYVdrek5BWXczY09VSHFhWmh5Szg1VCtBMG5MS3BNVG9TUEdvZ3VFOEpVRWNzZ0dGS0pyTmJ1aUR0TUMvelY0SzZ1czhaQUdXOEw3L0VZcmQrdjY3RW42bzBEZXdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTMwNzM1CWZpbGU6Q29yaW50IERlc2t0b3BfMC4xLjErMjAyNjEyMDEyMTExX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMSsyMDI2MTIwMTIxMTEKSGdBU0toRlZJeWJHdGt0YmpZb29DK2x0S1FNVXMzRGcremZIb2tRV2laemg0ckFGTkhya1FoYUUwL3lyZnUyaGpCZDZ6dm1kZnQ5ZFc1d1c1TUpXQnc9PQo="
     }
   }
 }
