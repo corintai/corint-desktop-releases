@@ -1,3 +1,4 @@
+/releases/
 /.staging-*/
 /.prepare-release.lock/
 .DS_Store
