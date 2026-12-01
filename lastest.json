@@ -3,34 +3,34 @@
   "download_base": "https://github.com/corintai/corint-desktop-releases/releases/download/",
   "platforms": {
     "darwin-aarch64": {
-      "version": "0.1.0",
-      "build_id": "202612012049",
-      "pub_date": "2026-12-01T12:49:00.000Z",
-      "app_version": "0.1.0+202612012049",
-      "notes": "Fix automatic updates on cold startup: initialize TLS, configure the native updater endpoint, and keep software updates available while macOS Keychain authorization is pending. Include signed macOS and Windows packages with version-bound signature verification.\n",
-      "url": "https://github.com/corintai/corint-desktop-releases/releases/download/v0.1.0-202612012049/corint-desktop-0.1.0-202612012049-darwin-aarch64.app.tar.gz",
-      "sha256": "8b3574ac72dfb69cd7b96d722bf08dbc13f59acedad21927625a6576cbfdfbe8",
-      "size": 14028142,
+      "version": "0.1.1",
+      "build_id": "202612012058",
+      "pub_date": "2026-12-01T12:58:00.000Z",
+      "app_version": "0.1.1+202612012058",
+      "notes": "Development build",
+      "url": "https://github.com/corintai/corint-desktop-releases/releases/download/v0.1.1-202612012058/corint-desktop-0.1.1-202612012058-darwin-aarch64.app.tar.gz",
+      "sha256": "d6738a1d02a19bd2022624d85ddcd856e0317324d3dc72e65f66ad6daa14b4c7",
+      "size": 14028139,
       "installers": [
         {
-          "url": "https://github.com/corintai/corint-desktop-releases/releases/download/v0.1.0-202612012049/corint-desktop-0.1.0-202612012049-darwin-aarch64-installer.dmg",
-          "sha256": "fff60ed6d056d515126a9f5dabf6c40d22743b07371fdbb291c03ee626a13df2",
-          "size": 13733489
+          "url": "https://github.com/corintai/corint-desktop-releases/releases/download/v0.1.1-202612012058/corint-desktop-0.1.1-202612012058-darwin-aarch64-installer.dmg",
+          "sha256": "4ff84d467a407696f63148741ca66bd7801bc2c4a21da5c98e5de5a84c4fc4a7",
+          "size": 13733485
         }
       ],
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTkUwYVdrek5BWTF2aUhyZ3hzL0I4ZTdPeGNzemozMHRINktGbGtuU1VSMFBOVUE1UG1Ld1FHVi9NRGVxN2xpN2dGM3E0aUhiVkZCeE0vMTBXa2dSYzdOZHVNQUsvZWdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTI5MzgxCWZpbGU6Q29yaW50IERlc2t0b3AuYXBwLnRhci5negl2ZXJzaW9uOjAuMS4wKzIwMjYxMjAxMjA0OQptL2hSK21zRUFSRFVWSUlkUVROTmxyLytRZDViWEw5TnR2dmltK3RuZXRJK1o5TmgvanJEaGtZaDU2L3RBWEYxdGthRXRZM0NuMjBjVkpKcWpuTDNDQT09Cg=="
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTkUwYVdrek5BWTExK0JQS2drM2RMWW90TFUyNStKL1hTOXNTU0VqaTVZK2lRdnRUVktVT0hJdjRFd1UrN1ZJZ2ZSL0VLNUtZSlNaelJsQmlDcHNrdm5UK2Z1cE5iekEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTI5OTQwCWZpbGU6Q29yaW50IERlc2t0b3AuYXBwLnRhci5negl2ZXJzaW9uOjAuMS4xKzIwMjYxMjAxMjA1OApZajAydmg4Tm1JQ2ljSjJJMkU2ZmtUOVRTQVNiNmp3bzNtY21NTi9oOWdwejgwZUM0N0VHcm1zQ25nandCc1RHV0I4Mzg4WnF1ZGlYMTZYV2NiZExEdz09Cg=="
     },
     "windows-x86_64": {
-      "version": "0.1.0",
-      "build_id": "202612012049",
-      "pub_date": "2026-12-01T12:49:00.000Z",
-      "app_version": "0.1.0+202612012049",
-      "notes": "Fix automatic updates on cold startup: initialize TLS, configure the native updater endpoint, and keep software updates available while macOS Keychain authorization is pending. Include signed macOS and Windows packages with version-bound signature verification.\n",
-      "url": "https://github.com/corintai/corint-desktop-releases/releases/download/v0.1.0-202612012049/corint-desktop-0.1.0-202612012049-windows-x86_64.exe",
-      "sha256": "535f35e9c374afb5f9ec15f6743182958225ac375e16c1f1390e2abdd9b10190",
-      "size": 5852932,
+      "version": "0.1.1",
+      "build_id": "202612012058",
+      "pub_date": "2026-12-01T12:58:00.000Z",
+      "app_version": "0.1.1+202612012058",
+      "notes": "Development build",
+      "url": "https://github.com/corintai/corint-desktop-releases/releases/download/v0.1.1-202612012058/corint-desktop-0.1.1-202612012058-windows-x86_64.exe",
+      "sha256": "13faadf6091b1547d03a2df2b033201bc5604d1c59436b9c1a488b48cb4bc95a",
+      "size": 5857374,
       "installers": [],
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTkUwYVdrek5BWXlaOXVEcFpsallpVm9zL1AvakEyc0UzS1Q1VTdqVzVpS2l3R3B2QnBZbE5kMWtSREFyOGVBaHNMK2NXL3h5UGcwSlF4THdmSzAxdG5OSU1lNzJqT1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTI5Mzk2CWZpbGU6Q29yaW50IERlc2t0b3BfMC4xLjArMjAyNjEyMDEyMDQ5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMCsyMDI2MTIwMTIwNDkKMm03c0JPMUs5TFlVNndiY2l2Y1BGMVV5WHA4Z2kza3hlVGJnSGlpWC9DQ2NiTmJuTERka2x1R284OVlhZ2ZYdUhiU00wWWZ6dkN1QTBVcFp6WitLQVE9PQo="
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTkUwYVdrek5BWThqZkhza0tXd1JqMzY3WXlaQlRybGdyT3Q2SEozZmZPSXdvMTFKUjBFa1NVdDA5WWVaUW1DanJPOE5TS1FyZUhrRXhNL0tWYUczQVVtSXlCUW9GUXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTI5OTU1CWZpbGU6Q29yaW50IERlc2t0b3BfMC4xLjErMjAyNjEyMDEyMDU4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMSsyMDI2MTIwMTIwNTgKb3ovNEd0NW1oamFWVkxzZ2ZQb1J3UkJVRWNGSHFSTHRkaXh4YTAyd0Uzdmo2clBvMVkxUnVhQkdPdW1WUlBjbCtlNW1iajE4d3lOSEZoSHNHT1VqQ3c9PQo="
     }
   }
 }
