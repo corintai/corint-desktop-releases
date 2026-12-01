@@ -1,5 +1,3 @@
-# Installers are uploaded as GitHub Release assets, not committed as Git blobs.
-/releases/
 /.staging-*/
 /.prepare-release.lock/
 .DS_Store

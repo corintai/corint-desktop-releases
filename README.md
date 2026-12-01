@@ -48,7 +48,11 @@ A same-version build with a newer ID is an update. Equal/older IDs and product-v
 
 ## Publish
 
-Copying files or pushing this repository does not upload installers. Binaries under `releases/` are intentionally Git-ignored. After checking the built packages:
+Installers and build manifests under `releases/` are committed to this repository and can be downloaded directly after pushing.
+
+Current macOS Apple Silicon installer: [Download Corint Desktop 0.1.0](https://github.com/corintai/corint-desktop-releases/raw/refs/heads/main/releases/v0.1.0-202612011854/corint-desktop-0.1.0-202612011854-darwin-aarch64.dmg).
+
+Pushing these files does not create GitHub Release assets. The app's configured update feed and the manifest's `download_base` still use GitHub Releases. To publish to those endpoints after checking the built packages:
 
 1. Create a draft GitHub Release with the exact directory tag `v<version>-<build_id>`.
 2. Upload the new build's updater artifacts, `.sig` files, installers, and its `lastest.json`.
