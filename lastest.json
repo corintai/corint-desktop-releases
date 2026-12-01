@@ -4,33 +4,33 @@
   "platforms": {
     "darwin-aarch64": {
       "version": "0.1.0",
-      "build_id": "202612012030",
-      "pub_date": "2026-12-01T12:30:00.000Z",
-      "app_version": "0.1.0+202612012030",
+      "build_id": "202612012036",
+      "pub_date": "2026-12-01T12:36:00.000Z",
+      "app_version": "0.1.0+202612012036",
       "notes": "Enable signed automatic updates on macOS and Windows. Embed the updater public key, verify version-bound signatures, and avoid duplicate update error messages.\n",
-      "url": "https://github.com/corintai/corint-desktop-releases/releases/download/v0.1.0-202612012030/corint-desktop-0.1.0-202612012030-darwin-aarch64.app.tar.gz",
-      "sha256": "a39dcb59f2191cebedf04c4d0475990c9aef217139860f9cefff84a2451e091c",
-      "size": 14006113,
+      "url": "https://github.com/corintai/corint-desktop-releases/releases/download/v0.1.0-202612012036/corint-desktop-0.1.0-202612012036-darwin-aarch64.app.tar.gz",
+      "sha256": "8a809bb31e67d7e74b37f7fef8fc36fe11cbd631be4b421198dc382c01d57e58",
+      "size": 14005270,
       "installers": [
         {
-          "url": "https://github.com/corintai/corint-desktop-releases/releases/download/v0.1.0-202612012030/corint-desktop-0.1.0-202612012030-darwin-aarch64-installer.dmg",
-          "sha256": "d665a1a38642606e9f324758e6842deb4aa70fbcf22b074d2ad6f8dc9e332950",
-          "size": 13712155
+          "url": "https://github.com/corintai/corint-desktop-releases/releases/download/v0.1.0-202612012036/corint-desktop-0.1.0-202612012036-darwin-aarch64-installer.dmg",
+          "sha256": "3988f274c435d93c10c625cc2169d676730df9bf358eea2a913fc7b50763ab9a",
+          "size": 13711083
         }
       ],
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTkUwYVdrek5BWXhQaXN6OHRXNUpEaTBQTTArS1FmakU5TSttK1NqNTZQdC9QNE5WOHhHcTdjRmdLSkJaSERBN3M3WVlacWFRZUwvNmpybEp4cUpXaENwcnc1UXJLMHc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTI4MzEwCWZpbGU6Q29yaW50IERlc2t0b3AuYXBwLnRhci5negl2ZXJzaW9uOjAuMS4wKzIwMjYxMjAxMjAzMApsUUFVM0VaYmtOalZNN1dTeEIzM0hYc1VlMUV2ZzMzZjRFc1NYaHlFZDN2anQxWjZXMWdUaUdzYW1UbjNqMnUyaytHejR5YnhaYTlqdHNCK29aMFBCZz09Cg=="
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTkUwYVdrek5BWTJ1Qmdyb0VSVnlTejMyM1FrdmxOMW95Uk1EcG9kUjFrWnJUL2RWOUQ4UkZwY1hUdFdESndiVWVtVTlMaFlqT3NHSC9MaS8za3RzVWZZczhLdEhOQ0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTI4NjQxCWZpbGU6Q29yaW50IERlc2t0b3AuYXBwLnRhci5negl2ZXJzaW9uOjAuMS4wKzIwMjYxMjAxMjAzNgptTnhEQVJIR2I2Um5pRnJSSVV3MTdQazdpSmtMcXV3R0RYUnlNcUxOZEtnLys1OEw3WXhFbU01eGpyMDVtWFV5cllQSjFRNE9VUXoxRmcreVNzeUVCdz09Cg=="
     },
     "windows-x86_64": {
       "version": "0.1.0",
-      "build_id": "202612012030",
-      "pub_date": "2026-12-01T12:30:00.000Z",
-      "app_version": "0.1.0+202612012030",
+      "build_id": "202612012036",
+      "pub_date": "2026-12-01T12:36:00.000Z",
+      "app_version": "0.1.0+202612012036",
       "notes": "Enable signed automatic updates on macOS and Windows. Embed the updater public key, verify version-bound signatures, and avoid duplicate update error messages.\n",
-      "url": "https://github.com/corintai/corint-desktop-releases/releases/download/v0.1.0-202612012030/corint-desktop-0.1.0-202612012030-windows-x86_64.exe",
-      "sha256": "c9c15c809ea0ab2506dfca90a0ba0ed72dd9355e1269f02f02f1854674adf155",
-      "size": 5851613,
+      "url": "https://github.com/corintai/corint-desktop-releases/releases/download/v0.1.0-202612012036/corint-desktop-0.1.0-202612012036-windows-x86_64.exe",
+      "sha256": "76be0dc2d329fba7152ac39f406997afb209307b8ad3a841432cf2d45b908cb5",
+      "size": 5850100,
       "installers": [],
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTkUwYVdrek5BWXc2WFlVa012czNIYjBxRmpLUTFkSWdBbHFHemljc3RtZG9td1Nqa2FYQ0FTeEZ3VHMwcERFczR3Zmk1MUloS2JGc0tYc251UWtOU2dyUmhic1RyeEFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTI4MzI4CWZpbGU6Q29yaW50IERlc2t0b3BfMC4xLjArMjAyNjEyMDEyMDMwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMCsyMDI2MTIwMTIwMzAKYU5CV1p4QktwZnF6OXJJNE91K0pmUU1oZGlDQUtWRjkwN0cySDRJR1h1L0F3YWlwQnVRMjY5NUxiVW81UEx4VHFWUUVjMDllUU9kcDhxSjJ1bElhQVE9PQo="
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTkUwYVdrek5BWS80aFk3QnZScGhPeFRGT2c5cU5vVUwrMS9KUE1sdCtqMFRGUHM5SVRiS0d3K09HTmY3SEdWWUpvU215TGNSYnFib1p3d09JQWU0QVFiRXp1NWRtRmd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTI4NjU5CWZpbGU6Q29yaW50IERlc2t0b3BfMC4xLjArMjAyNjEyMDEyMDM2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMCsyMDI2MTIwMTIwMzYKSWpUaFl1THhJSlU4K3o1d0dqSEZyMno4Ulo3Z1dGelA4T0h2Z2JmeGNKM3hjdUwydUR2bWl6a1BEbWVERkdPRTkvSm13SEpGUG42NWVFMjkwQ2NRQ1E9PQo="
     }
   }
 }
