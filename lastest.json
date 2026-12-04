@@ -3,34 +3,34 @@
   "download_base": "https://github.com/corintai/corint-desktop-releases/releases/download/",
   "platforms": {
     "darwin-aarch64": {
-      "version": "0.1.3",
-      "build_id": "202612031726",
-      "pub_date": "2026-12-03T09:26:00.000Z",
-      "app_version": "0.1.3+202612031726",
-      "notes": "add running progress\n",
-      "url": "https://github.com/corintai/corint-desktop-releases/releases/download/v0.1.3-202612031726/corint-desktop-0.1.3-202612031726-darwin-aarch64.app.tar.gz",
-      "sha256": "14dd1ff522ce70d914a00094ca45020f954e95dd8aaf1fb50db4812841fe79bd",
-      "size": 14403372,
+      "version": "0.1.4",
+      "build_id": "202612041136",
+      "pub_date": "2026-12-04T03:36:00.000Z",
+      "app_version": "0.1.4+202612041136",
+      "notes": "- Refreshed the companion panel with clearer task counts and highlighted tasks awaiting your attention.\n- Moved Preferences and Disconnect Account controls to the panel header.\n- Added empty-state guidance for revisiting conversations or starting a task.\n- Fixed Pet toolbar hover highlighting on macOS when the window is inactive, and improved keyboard focus and press feedback.\n",
+      "url": "https://github.com/corintai/corint-desktop-releases/releases/download/v0.1.4-202612041136/corint-desktop-0.1.4-202612041136-darwin-aarch64.app.tar.gz",
+      "sha256": "c295ecf906a3f0626cef5aad9c1ad071eba03ab3f4552064d5c1bbab7f373138",
+      "size": 14403839,
       "installers": [
         {
-          "url": "https://github.com/corintai/corint-desktop-releases/releases/download/v0.1.3-202612031726/corint-desktop-0.1.3-202612031726-darwin-aarch64-installer.dmg",
-          "sha256": "214bff2c219ab9c2765ec3d40c2c03b83b79da5bb648f9bb0f5f56fc974c04b0",
-          "size": 14091631
+          "url": "https://github.com/corintai/corint-desktop-releases/releases/download/v0.1.4-202612041136/corint-desktop-0.1.4-202612041136-darwin-aarch64-installer.dmg",
+          "sha256": "109441a18f6fb99821b123ea4c8a46330ca8b943969c078680699a3c1e5a8098",
+          "size": 14091842
         }
       ],
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTkUwYVdrek5BWXphblk1YW9TeDkrYnpQMHppbm9kekMvc0ZxZSswSHFKdWxuV2wwdG5ENEtPTkRhRGRYMGI0bm9zZlNmVWs3b2NsMmI2dWN1eWZ4RWQ2U1BlVEk3MmdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjkwMDgwCWZpbGU6Q29yaW50IERlc2t0b3AuYXBwLnRhci5negl2ZXJzaW9uOjAuMS4zKzIwMjYxMjAzMTcyNgpFS2ZIWUJ3cS9zVXZoWHdkU3JieXlXR01pb2Fna0NvekE2bDZLeGdXZU9MUnZCaTZFclRoaC9ReTdNdm5DclZuaFZ1OTltMmY4OVQ1UzU0WWZOd1lBZz09Cg=="
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTkUwYVdrek5BWTNZdHRXcU83cWo2QjVPR1Mza2RRcWFnQzdwNkJIRm9yMjhPSjdIWUpyV0xRVWZPamZEbkdFNHhVamtFQVQxc3RWbHdMYmhpYml6RjVOVEViR1hUamdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzU1NDgzCWZpbGU6Q29yaW50IERlc2t0b3AuYXBwLnRhci5negl2ZXJzaW9uOjAuMS40KzIwMjYxMjA0MTEzNgpuOHh0d2Vkdm9YRE1ISmh6NW9rT1hEUERyUHFGUDV4SGRWd1Y1V1A4S2FzS3B3MnloajVrTEE0T251SnlqcVN1a0FWM21zYjJ1b2p2ZmluQUlXcjVCdz09Cg=="
     },
     "windows-x86_64": {
-      "version": "0.1.3",
-      "build_id": "202612031726",
-      "pub_date": "2026-12-03T09:26:00.000Z",
-      "app_version": "0.1.3+202612031726",
-      "notes": "add running progress\n",
-      "url": "https://github.com/corintai/corint-desktop-releases/releases/download/v0.1.3-202612031726/corint-desktop-0.1.3-202612031726-windows-x86_64.exe",
-      "sha256": "0180fd3fbd04828713a3b89dc0f5755be63ea347caf996d6d69948bfe3cb5c26",
-      "size": 6025572,
+      "version": "0.1.4",
+      "build_id": "202612041136",
+      "pub_date": "2026-12-04T03:36:00.000Z",
+      "app_version": "0.1.4+202612041136",
+      "notes": "- Refreshed the companion panel with clearer task counts and highlighted tasks awaiting your attention.\n- Moved Preferences and Disconnect Account controls to the panel header.\n- Added empty-state guidance for revisiting conversations or starting a task.\n- Fixed Pet toolbar hover highlighting on macOS when the window is inactive, and improved keyboard focus and press feedback.\n",
+      "url": "https://github.com/corintai/corint-desktop-releases/releases/download/v0.1.4-202612041136/corint-desktop-0.1.4-202612041136-windows-x86_64.exe",
+      "sha256": "6f4ad83849debfbafd334c4ee782c76b751fd6d3021e9b11a8091e6a1ce06af2",
+      "size": 6033100,
       "installers": [],
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTkUwYVdrek5BWXgvK2Z6TlowRS9zRnI1WmlDZmZPUEkzY2RJQ3JTWktMMU5wTUwvdllXMW5vQmQ5ZUJoMDdLa1hEY0dHQTlveVg0WXdmbWw0aCtHVGlaLzhxcDUwM0E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjkwMDk4CWZpbGU6Q29yaW50IERlc2t0b3BfMC4xLjMrMjAyNjEyMDMxNzI2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMysyMDI2MTIwMzE3MjYKL25uT2xnZEJ4VHV5cEh0bkVhUWFZeE5oZTF1ekxYTmlFaU5obWF3d00xcUZEeFNNODZWL01QM0pjemp5K0NlL3FDM2lLN1lIZURFbFVtTmxFQnBCQXc9PQo="
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTkUwYVdrek5BWXorbUFrUVpiTFFocDV1cGxKUXM3VmJiNnIyU0thMWNPU3pOaVZyODFwQm01M05QYVZQTlpoR2hoclZ5YXV0RmhoVjlQSlFmVFBJc09NbWJsYmZQMFFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzU1NTAwCWZpbGU6Q29yaW50IERlc2t0b3BfMC4xLjQrMjAyNjEyMDQxMTM2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuNCsyMDI2MTIwNDExMzYKOVBLZXlmcFIxajIzeVpDa09URXUvV3g1UGZxT3VrSzhwM1JIcmtEZktIQkd4MEdmSXAxREZaR0RyTlF5b0hBdXF4NU91UXAzRm16Z1czSkZjY2VoQ2c9PQo="
     }
   }
 }
