@@ -1,73 +1,91 @@
-# Corint Desktop Releases
+# Corint Desktop
 
-Corint Desktop for macOS and Windows. Public distribution repository; no application source or signing credentials belong here.
+Meet **Cori**, your desktop companion for Corint. Start a task, keep an eye on its progress, and get a reminder when a result is ready or Corint needs your input. Open the conversation in Corint Web to read the full result, answer questions, or review a request.
 
-## Build and copy
+[Download Corint Desktop](https://github.com/corintai/corint-desktop-releases/releases/latest)
 
-Run from the sibling `corint-cognition` checkout:
+## Install
 
-```bash
-# Interactive: version, platform, output directory
-./scripts/package-desktop.sh
+You will need a Corint account and the Web address you use to sign in. If your organization provides Corint, ask your administrator for these details.
 
-# Signed/notarized production build; signing environment must already be configured
-./scripts/package-desktop.sh --version 0.1.1 --platform macos --release --notes /path/release-notes.md
-```
+Choose the installer for your computer from the [latest release](https://github.com/corintai/corint-desktop-releases/releases/latest):
 
-Enter a version when prompted, or provide `--version x.y.z` / `CORINT_DESKTOP_VERSION` to skip it; the CLI value takes precedence. Invalid interactive versions are retried; EOF without a version fails. It sets the app version, updater signature identity, installer filenames and manifest together. No source/package.json/Cargo version edits are needed.
+| Your computer | Download | Installation |
+| --- | --- | --- |
+| **macOS · Apple Silicon** | The `.dmg` file | Open it, drag **Corint Desktop** into **Applications**, then launch the app. |
+| **Windows · x64** | The `.exe` file | Run it, follow the setup instructions, then launch **Corint Desktop** from the Start menu. |
 
-The output prompt defaults to the sibling `../corint-desktop-releases`; press Enter to keep it or type another directory. `--output DIR` skips that prompt. Custom relative paths resolve from the invocation directory; spaces and `~` are supported. Supply version, platform and output flags for unattended builds.
-`--build-id yyyyMMddHHmm` sets a shared ID when building macOS and Windows separately; otherwise the ID is generated once at build start in Asia/Shanghai time. Do not reuse an ID for another build of the same platform.
+On Windows, keep your computer online during setup so it can install Microsoft Edge WebView2 if needed. If there is no installer for your computer, contact your administrator.
 
-```text
-lastest.json                         # single feed, generated after any successful build
-lastest.example.json                 # schema example only, never upload as an update feed
-releases/
-  v0.1.0-202612011800/
-    corint-desktop-0.1.0-202612011800-darwin-aarch64.app.tar.gz
-    corint-desktop-0.1.0-202612011800-darwin-aarch64.app.tar.gz.sig
-    corint-desktop-0.1.0-202612011800-darwin-aarch64-installer.dmg
-    lastest.json
-```
+## Connect your account
 
-All builds update the same `lastest.json`. Automatic installation still requires a valid updater signature for the selected platform; unsigned entries for other platforms do not block signed updates. Interrupted/failed copies preserve the previous root feed. Existing packages are immutable; duplicate or older IDs are rejected. Building one platform preserves the other platform's previous release metadata.
+### 1. Set your Corint Web address
 
-## Manifest
+1. Open **Preferences** from the Corint Desktop menu in the macOS menu bar or Windows system tray.
+2. Enter your **Corint Web address**, such as `https://work.corint.ai`, or the address provided by your administrator.
+3. Click **Save preferences**.
 
-- `version`: product version, e.g. `0.1.0`.
-- `build_id`: Beijing-time build identity, e.g. `202612011800`; clients compare the platform's value to their embedded ID.
-- `app_version`: `version+build_id`, embedded in the app and bound by the updater signature.
-- `pub_date`: ISO 8601 update timestamp.
-- `notes`: release notes.
-- `platforms`: independent version/build/date/notes and download information for each OS/architecture.
-- `download_base`: fixed GitHub Release download prefix. Relative `url` values are `tag/filename`, not repository file paths.
-- `signature`: updater `.sig` contents. `sha256` and `size` record copied bytes; package authentication uses the updater signature.
-- `installers`: optional first-install packages; macOS updates use `.app.tar.gz`, not DMG.
+Use the address of your Corint workspace, not a link to an individual conversation. Changing this address disconnects the current account, so you will need to connect again.
 
-A same-version build with a newer ID is an update. Equal/older IDs and product-version downgrades are not. Changing only the manifest ID cannot convert an old signed package into a new build.
+<img src="assets/screenshots/preferences.png" alt="Preferences showing the Corint Web address, notification options, launch at login, updates, and language." width="420">
 
-## Publish
+### 2. Authorize the desktop app
 
-Installers and build manifests under `releases/` are committed to this repository and can be downloaded directly after pushing.
+1. Click Cori, or choose **Open panel** from the application menu.
+2. Click **Connect account**. An authorization page opens in your browser, and a code appears in the desktop panel.
+3. Sign in in the browser and check that you are using the right account.
+4. Click **Copy code** in the desktop panel, paste it into **Verification code** on the browser page, and click **Approve**.
+5. Return to Corint Desktop. Your account name appears when the connection is ready.
 
-Current macOS Apple Silicon installer: [Download Corint Desktop 0.1.0](https://github.com/corintai/corint-desktop-releases/raw/refs/heads/main/releases/v0.1.0-202612011854/corint-desktop-0.1.0-202612011854-darwin-aarch64.dmg).
+Signing in to the website alone does not connect the desktop app; complete the approval step too. If the code expires, cancel the authorization in the panel and click **Connect account** again.
 
-Pushing these files does not create GitHub Release assets. The app's configured update feed and the manifest's `download_base` still use GitHub Releases. To publish to those endpoints after checking the built packages:
+## Start a task
 
-1. Create a draft GitHub Release with the exact directory tag `v<version>-<build_id>`.
-2. Upload the new build's updater artifacts, `.sig` files, installers, and its `lastest.json`.
-3. Verify every URL in the manifest, including older tags retained for other platforms.
-4. Publish that release and mark it Latest. Never replace an existing package with different bytes.
+1. Hover over Cori and click **New task** (the pencil icon).
+2. Describe what you want done. Use **+** to attach files if needed, and wait for uploads to finish.
+3. Click **Send task** or press **Enter**. Use **Shift+Enter** for a new line.
+4. The conversation opens in your browser after submission. Continue there to review results or answer questions.
 
-The app reads:
-`https://github.com/corintai/corint-desktop-releases/releases/latest/download/lastest.json`
+For example: “Summarize this month's portfolio performance and highlight changes that need attention.”
 
-The canonical filename is **lastest.json**, as specified by the product. No release is published by the build scripts. `lastest.example.json` is only an example, not a feed.
+<img src="assets/screenshots/new-task.png" alt="Cori with the task composer open, showing a sample request and the attachment and send buttons." width="360">
 
-## Revision History
+## Follow your tasks
 
-- 2026-12-01: Added build-aware manifests, automatic local staging, platform preservation and the GitHub Release publication workflow.
+Click Cori or choose **Open panel** to see your tasks. Select a status to filter the list, then click a conversation to open it in Corint Web.
 
-- 2026-12-01: Product versions are explicit build inputs (`--version`), independent of npm/Cargo package versions.
+| Status | What to do |
+| --- | --- |
+| **Pending** | Open the conversation to provide information or review a request. |
+| **Running** | Check back as the task progresses. |
+| **Done** | Open the conversation to read an unread result. |
+| **Failed** | Open the conversation to review an unread error and decide what to do next. |
+| **Cancelled** | Review a task you stopped. |
 
-- 2026-12-01: Added interactive version/output prompts and unified all builds under `lastest.json`; updater signatures remain required for automatic installation.
+<img src="assets/screenshots/task-panel.png" alt="The task panel with Pending, Running, Done, Failed, and Cancelled filters and three sample conversations." width="360">
+
+The screenshots above are interface previews with sample account and task data. Appearance may vary with your version and system theme.
+
+- **Quick updates:** Click the **bell** under Cori to show or hide task cards. A card lets you open the conversation, send a **Follow up**, or **Stop task** while it is running.
+- **Recent conversations:** Choose **Recents** in the panel. Use the **Open Corint** globe icon under Cori to return to your Web workspace.
+- **Unread results:** Opening the panel does not mark a result as read. Read it in Corint Web, or choose **Mark all as read** in the panel to clear reminders. Questions and reviews still need your response in Corint Web.
+- **Dismiss a reminder:** Use the **×** on a task card or conversation row to remove its reminder. This does not stop a running task; use **Stop task** for that.
+
+## Make Cori work for you
+
+In **Preferences**, choose your **Language**, enable **Launch at login**, or turn on **System notifications** to receive notifications while Cori is hidden. Use **Open system notification settings** to check your computer's notification permissions.
+
+You can drag Cori to a convenient spot on your desktop. Use **Hide Cori** in the application menu to hide the companion and the same menu to show it again. Closing a panel or hiding Cori keeps the app running; choose **Quit Cori** to exit.
+
+To update, choose **Check for updates** from the application menu. When the download is ready, click **Install and restart**. Enable **Update automatically** in Preferences to download updates in the background; you still choose when to install.
+
+## Need help?
+
+- **Cannot connect?** Check the address in Preferences and confirm that you can sign in at that address in your browser.
+- **Still waiting for authorization?** Enter the code on the browser authorization page and click **Approve**. If it expired, start again from **Connect account**.
+- **Wrong account?** Use **Disconnect account** in the panel, switch accounts in your browser, and connect again.
+- **Asked to sign in again?** Reconnect your account. Unsent task text is kept on this device; review it and send it when you are ready.
+- **No notification banners?** Check **System notifications**, your computer's notification permissions, and Do Not Disturb settings. When Cori is visible, use its bell and task cards for updates.
+- **Cannot update?** Try **Check for updates** again, or download the installer from the [latest release](https://github.com/corintai/corint-desktop-releases/releases/latest).
+
+If you still need help, share the error message and your app version with your administrator. The version is shown under **About Cori** in the application menu.
