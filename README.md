@@ -1,6 +1,6 @@
-# Corint Desktop
+<h1><img src="assets/screenshots/cori.png" alt="Cori desktop companion" width="120" align="middle"> Cori</h1>
 
-Meet **Cori**, your desktop companion for Corint. Start a task, keep an eye on its progress, and get a reminder when a result is ready or Corint needs your input. Open the conversation in Corint Web to read the full result, answer questions, or review a request.
+**Corint Desktop for macOS and Windows.** Meet Cori, your desktop companion for Corint. Start a task, keep an eye on its progress, and get a reminder when a result is ready or Corint needs your input. Open the conversation in Corint Web to read the full result, answer questions, or review a request.
 
 [Download Corint Desktop](https://github.com/corintai/corint-desktop-releases/releases/latest)
 
