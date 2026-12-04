@@ -3,34 +3,34 @@
   "download_base": "https://github.com/corintai/corint-desktop-releases/releases/download/",
   "platforms": {
     "darwin-aarch64": {
-      "version": "0.1.4",
-      "build_id": "202612041136",
-      "pub_date": "2026-12-04T03:36:00.000Z",
-      "app_version": "0.1.4+202612041136",
-      "notes": "- Refreshed the companion panel with clearer task counts and highlighted tasks awaiting your attention.\n- Moved Preferences and Disconnect Account controls to the panel header.\n- Added empty-state guidance for revisiting conversations or starting a task.\n- Fixed Pet toolbar hover highlighting on macOS when the window is inactive, and improved keyboard focus and press feedback.\n",
-      "url": "https://github.com/corintai/corint-desktop-releases/releases/download/v0.1.4-202612041136/corint-desktop-0.1.4-202612041136-darwin-aarch64.app.tar.gz",
-      "sha256": "c295ecf906a3f0626cef5aad9c1ad071eba03ab3f4552064d5c1bbab7f373138",
-      "size": 14403839,
+      "version": "0.1.5",
+      "build_id": "202612041217",
+      "pub_date": "2026-12-04T04:17:00.000Z",
+      "app_version": "0.1.5+202612041217",
+      "notes": "- Added clearer sign-in prompts for invalid sessions and unavailable accounts, with session checks continuing while the companion is hidden.\n- Preserved unsent task drafts when sign-in is required, without automatically sending them after reconnection.\n",
+      "url": "https://github.com/corintai/corint-desktop-releases/releases/download/v0.1.5-202612041217/corint-desktop-0.1.5-202612041217-darwin-aarch64.app.tar.gz",
+      "sha256": "20068ecbc6d1f86bbe04074af9cc547c2d20fbff9bdd675d07cc447fe5ad351f",
+      "size": 14405055,
       "installers": [
         {
-          "url": "https://github.com/corintai/corint-desktop-releases/releases/download/v0.1.4-202612041136/corint-desktop-0.1.4-202612041136-darwin-aarch64-installer.dmg",
-          "sha256": "109441a18f6fb99821b123ea4c8a46330ca8b943969c078680699a3c1e5a8098",
-          "size": 14091842
+          "url": "https://github.com/corintai/corint-desktop-releases/releases/download/v0.1.5-202612041217/corint-desktop-0.1.5-202612041217-darwin-aarch64-installer.dmg",
+          "sha256": "0faf6b7b8ab9ba53a55a21d5441de7b2c1f49c2fbc1f8746d5b6815e9b07f08d",
+          "size": 14091682
         }
       ],
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTkUwYVdrek5BWTNZdHRXcU83cWo2QjVPR1Mza2RRcWFnQzdwNkJIRm9yMjhPSjdIWUpyV0xRVWZPamZEbkdFNHhVamtFQVQxc3RWbHdMYmhpYml6RjVOVEViR1hUamdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzU1NDgzCWZpbGU6Q29yaW50IERlc2t0b3AuYXBwLnRhci5negl2ZXJzaW9uOjAuMS40KzIwMjYxMjA0MTEzNgpuOHh0d2Vkdm9YRE1ISmh6NW9rT1hEUERyUHFGUDV4SGRWd1Y1V1A4S2FzS3B3MnloajVrTEE0T251SnlqcVN1a0FWM21zYjJ1b2p2ZmluQUlXcjVCdz09Cg=="
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTkUwYVdrek5BWTBselNkRWZZQk1zUjhrU01qbWhhN3lVNy9ybUJmSnZRdExpRkM0OXRnZVBNeSttNWVZa2hoaFg5UmN3SDBvbS83T2hPdUhDeW5lQ0pvTWUrVTErcXdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzU3OTczCWZpbGU6Q29yaW50IERlc2t0b3AuYXBwLnRhci5negl2ZXJzaW9uOjAuMS41KzIwMjYxMjA0MTIxNwpmVzBsYmdhdTRQR1EzVE8wN2w5TGFRbGdia1BCMjBCdXhQSkg2SERZZCtOK0VIV2pXNlNaMGZ3UDlUcUdXM0FFMzNNZGdFOG1NcnNmVDNtUzB1SmpBUT09Cg=="
     },
     "windows-x86_64": {
-      "version": "0.1.4",
-      "build_id": "202612041136",
-      "pub_date": "2026-12-04T03:36:00.000Z",
-      "app_version": "0.1.4+202612041136",
-      "notes": "- Refreshed the companion panel with clearer task counts and highlighted tasks awaiting your attention.\n- Moved Preferences and Disconnect Account controls to the panel header.\n- Added empty-state guidance for revisiting conversations or starting a task.\n- Fixed Pet toolbar hover highlighting on macOS when the window is inactive, and improved keyboard focus and press feedback.\n",
-      "url": "https://github.com/corintai/corint-desktop-releases/releases/download/v0.1.4-202612041136/corint-desktop-0.1.4-202612041136-windows-x86_64.exe",
-      "sha256": "6f4ad83849debfbafd334c4ee782c76b751fd6d3021e9b11a8091e6a1ce06af2",
-      "size": 6033100,
+      "version": "0.1.5",
+      "build_id": "202612041217",
+      "pub_date": "2026-12-04T04:17:00.000Z",
+      "app_version": "0.1.5+202612041217",
+      "notes": "- Added clearer sign-in prompts for invalid sessions and unavailable accounts, with session checks continuing while the companion is hidden.\n- Preserved unsent task drafts when sign-in is required, without automatically sending them after reconnection.\n",
+      "url": "https://github.com/corintai/corint-desktop-releases/releases/download/v0.1.5-202612041217/corint-desktop-0.1.5-202612041217-windows-x86_64.exe",
+      "sha256": "5182403f0accbf64c156c22886ed20c668ed26fa1fa1560ad6f29201bd152529",
+      "size": 6031094,
       "installers": [],
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTkUwYVdrek5BWXorbUFrUVpiTFFocDV1cGxKUXM3VmJiNnIyU0thMWNPU3pOaVZyODFwQm01M05QYVZQTlpoR2hoclZ5YXV0RmhoVjlQSlFmVFBJc09NbWJsYmZQMFFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzU1NTAwCWZpbGU6Q29yaW50IERlc2t0b3BfMC4xLjQrMjAyNjEyMDQxMTM2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuNCsyMDI2MTIwNDExMzYKOVBLZXlmcFIxajIzeVpDa09URXUvV3g1UGZxT3VrSzhwM1JIcmtEZktIQkd4MEdmSXAxREZaR0RyTlF5b0hBdXF4NU91UXAzRm16Z1czSkZjY2VoQ2c9PQo="
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTkUwYVdrek5BWTBzLytSa05SZFpmQnlnQ0xsS1B4cy9YVDBpdkt4eE1KekdkS2YzVkZBaHhOWWs2MFhkMC90SjM1OEUzWGpjTDRDYTlQdUdhRnRCVEd6NXJ5aENPVnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzU3OTkwCWZpbGU6Q29yaW50IERlc2t0b3BfMC4xLjUrMjAyNjEyMDQxMjE3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuNSsyMDI2MTIwNDEyMTcKenRSeWFQNkZpdjRnaVloLzBlZDZrU0xQVHZtZkNMaE9GU0VneFcyZStvTzV0OHZxU2J5REtyOVUxUk1KZ2pMbmFWSHVEUVBXV3VXMS84N0J5NzZ0Q2c9PQo="
     }
   }
 }
